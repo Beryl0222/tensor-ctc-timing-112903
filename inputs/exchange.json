@@ -1,0 +1,253 @@
+{
+  "symbols": [
+    "_",
+    "到",
+    "海",
+    "站"
+  ],
+  "blank": "_",
+  "frame_ms": 40,
+  "shards": [
+    {
+      "id": "lead",
+      "frames": [
+        [
+          0,
+          [
+            -1,
+            2,
+            -2,
+            -3
+          ]
+        ],
+        [
+          1,
+          [
+            -0.3,
+            2,
+            -3,
+            -1
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "body",
+      "frames": [
+        [
+          2,
+          [
+            1,
+            2,
+            -2,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            -1,
+            1,
+            1,
+            -2
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "tail",
+      "frames": [
+        [
+          4,
+          [
+            1,
+            -1,
+            2,
+            -2
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            -2,
+            0,
+            2
+          ]
+        ],
+        [
+          6,
+          [
+            1,
+            -2,
+            -1,
+            2
+          ]
+        ]
+      ]
+    }
+  ],
+  "shard_versions": [
+    {
+      "id": "s0",
+      "visible": [
+        "lead",
+        "tail"
+      ]
+    },
+    {
+      "id": "s1",
+      "visible": [
+        "lead",
+        "body",
+        "tail"
+      ]
+    },
+    {
+      "id": "s1-resplit",
+      "visible": [
+        "tail",
+        "joined-left",
+        "joined-middle"
+      ]
+    }
+  ],
+  "resplit": [
+    {
+      "id": "joined-left",
+      "use": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "joined-middle",
+      "use": [
+        3
+      ]
+    }
+  ],
+  "transcriptions": [
+    {
+      "id": "twice",
+      "text": [
+        "到",
+        "到",
+        "站"
+      ],
+      "windows": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "twice-alt",
+      "text": [
+        "到",
+        "到",
+        "站"
+      ],
+      "windows": [
+        [
+          0,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    {
+      "id": "sea",
+      "text": [
+        "到",
+        "海",
+        "站"
+      ],
+      "windows": null
+    },
+    {
+      "id": "silent",
+      "text": [],
+      "windows": []
+    }
+  ],
+  "edits": [
+    {
+      "id": "v0",
+      "changes": []
+    },
+    {
+      "id": "v1",
+      "changes": [
+        {
+          "entry": "twice",
+          "position": 1,
+          "window": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "changes": [
+        {
+          "entry": "twice-alt",
+          "position": 1,
+          "window": [
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "subtitles": {
+    "prefix_mass": 0.72,
+    "time_mass": 0.9,
+    "max_interval_ms": 100
+  },
+  "training": [
+    {
+      "id": "one-line",
+      "text_prefix": [
+        "到"
+      ]
+    },
+    {
+      "id": "twice-only",
+      "text_prefix": [
+        "到",
+        "到",
+        "站"
+      ]
+    }
+  ],
+  "limits": {
+    "workspace_cells": 180,
+    "development_shape": [
+      4096,
+      64,
+      256
+    ],
+    "log_tolerance": 1e-08
+  }
+}
