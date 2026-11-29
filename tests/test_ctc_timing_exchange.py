@@ -21,3 +21,6 @@ class ExchangeTests(unittest.TestCase):
         self.assertNotIn("body", bundle["shard_versions"][0]["visible"])
         self.assertEqual(sorted(i for part in bundle["resplit"] for i in part["use"]), [0, 1, 2, 3])
         self.assertEqual(bundle["edits"][1]["changes"][0]["window"], bundle["edits"][2]["changes"][0]["window"])
+        self.assertIsNone(entries[2]["windows"])
+        self.assertEqual(entries[2]["text"], entries[4]["text"])
+        self.assertEqual(bundle["edits"][-1]["changes"][0]["entry"], entries[4]["id"])

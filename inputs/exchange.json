@@ -186,6 +186,28 @@
       "id": "silent",
       "text": [],
       "windows": []
+    },
+    {
+      "id": "sea-editor",
+      "text": [
+        "到",
+        "海",
+        "站"
+      ],
+      "windows": [
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          7
+        ]
+      ]
     }
   ],
   "edits": [
@@ -215,6 +237,19 @@
           "window": [
             3,
             4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "changes": [
+        {
+          "entry": "sea-editor",
+          "position": 1,
+          "window": [
+            3,
+            5
           ]
         }
       ]
